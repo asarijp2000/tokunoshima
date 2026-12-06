@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>テーマソング「ワイドワイド徳之島」｜徳之島スタンプマラニック大会2027</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: "Noto Sans JP", sans-serif; background: #fafaf9; color: #1e293b; }
+  </style>
+</head>
+<body>
+  <header class="fixed top-0 left-0 right-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/70">
+    <div class="max-w-3xl mx-auto px-4 h-14 flex items-center justify-between">
+      <a href="index.html" class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-sky-600 text-white text-sm font-bold hover:bg-sky-700 transition-colors shadow-sm">
+        <span>←</span><span>戻る</span>
+      </a>
+      <span class="text-xs sm:text-sm font-bold text-sky-900">徳之島スタンプマラニック<span class="text-orange-500 ml-1">2027</span></span>
+    </div>
+  </header>
+
+  <main class="pt-24 pb-16 px-4">
+    <div class="max-w-2xl mx-auto text-center">
+      <span class="inline-block px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-bold tracking-wider mb-3">THEME SONG</span>
+      <h1 class="text-3xl sm:text-5xl font-black text-sky-900 mb-2">ワイドワイド徳之島</h1>
+      <p class="text-slate-600 text-sm sm:text-base mb-1">徳之島スタンプマラニック大会2027 テーマソング</p>
+      <p class="text-slate-500 text-xs sm:text-sm mb-8">作詞：實　夏三　／　作曲：實　夏三×SUNO AI</p>
+
+      <div class="bg-white rounded-2xl shadow-md border border-slate-200 p-4 mb-10">
+        <audio id="player" controls preload="metadata" class="w-full">
+          <source src="theme_song.aac" type="audio/mpeg" />
+          お使いのブラウザは音声再生に対応していません。
+        </audio>
+      </div>
+
+      <section class="bg-gradient-to-br from-sky-50 via-white to-orange-50 rounded-3xl border border-slate-200 shadow-sm px-6 py-10 text-base sm:text-lg font-medium text-slate-800">
+        <h2 class="sr-only">歌詞</h2>
+        <p class="mb-8 leading-9">ワイドワイド徳之島　青い海青い空<br />島の風が呼んでいる　みんなで行こう　徳之島<br />レッツゴー　伊仙町ほーらい館から笑顔いっぱい走りだそう<br />島まるごと楽しむスタンプマラニック　感じようエネルギーあふれる徳之島<br />大地の恵みが笑っている　出会う笑顔に手をつなぎ　結の心でつながろう<br />ワイドワイド徳之島　めぐってつながってふれあって<br />ワイドワイド徳之島　命輝く宝の島　走ろう歩こう楽しもう</p>
+        <p class="mb-8 leading-9">闘牛の島熱き徳之島　心揺さぶる　島唄三線の音色<br />じいちゃんばあちゃん子ども達　みんなの笑顔が力になる<br />長寿と子宝の島　笑顔の島　赤土育ちのじゃがいもに<br />黒糖焼酎マンゴータンカン<br />命巡る食の恵み　笑顔が集う徳之島<br />ワイドワイド徳之島　めぐってつながってふれあって<br />ワイドワイド徳之島　豊かな自然と人の島　ワイルドな道も楽しもう</p>
+        <p class="mb-8 leading-9">徳之島スタンプマラニック　ご縁が広がる島の旅<br />キャサリンとハイチーズ　ハイ　もう一枚<br />世界自然遺産の島徳之島　みんなで楽しもう<br />伊仙町をめぐって徳之島町天城町を越えてまた会おう<br />一歩一歩が宝物　島の未来へつながっていく<br />自然とともに風を感じて出会った笑顔　胸に刻もう<br />ワイドワイド徳之島　めぐってつながってふれあって<br />ワイドワイド徳之島　世界に誇れる宝の島<br />ワイドワイド　ワイドワイド　情熱の島　徳之島<br />徳之島　走ろう歩こうまた会おう<br />みんなの笑顔が島の宝<br />ワイドワイド徳之島　ヘイ</p>
+      </section>
+
+      <a href="index.html" class="inline-flex items-center gap-2 mt-10 px-8 py-4 rounded-full bg-sky-600 text-white font-bold shadow-lg hover:bg-sky-700 transition-colors">
+        <span>←</span><span>戻る（トップページへ）</span>
+      </a>
+    </div>
+  </main>
+
+  <script>
+    // ページを開いたら自動再生を試みる（ブラウザの制限で止められた場合は再生ボタンで再生）
+    (function () {
+      var a = document.getElementById('player');
+      var p = a.play();
+      if (p && p.catch) p.catch(function () {});
+    })();
+  </script>
+</body>
+</html>
